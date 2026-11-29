@@ -1,0 +1,33 @@
+{
+  "manifestVersion": 2,
+  "id": "amber-chronometer",
+  "name": "Amber Chronometer",
+  "version": "0.1.0",
+  "description": "Retro amber-CRT app and terminal themes in the style of a brass-era instrument.",
+  "engines": {
+    "orca": ">=1.4.246"
+  },
+  "execution": "data",
+  "contributes": {
+    "themes": [
+      {
+        "id": "amber-chronometer-dark",
+        "title": "Amber Chronometer",
+        "path": "themes/dark.json"
+      }
+    ],
+    "terminalThemes": [
+      {
+        "id": "amber-chronometer-terminal",
+        "title": "Amber Chronometer",
+        "path": "terminal/dark.json"
+      }
+    ]
+  },
+  "author": {
+    "name": "bit0x43",
+    "url": "https://github.com/bit0x43"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/bit0x43/amber-chronometer-orca"
+}
