@@ -2,8 +2,8 @@
   "manifestVersion": 2,
   "id": "amber-chronometer",
   "name": "Amber Chronometer",
-  "version": "0.1.0",
-  "description": "Retro amber-CRT app and terminal themes in the style of a brass-era instrument.",
+  "version": "0.2.0",
+  "description": "Retro amber-CRT app and terminal themes in the style of a brass-era instrument, in classic and soft variants.",
   "engines": {
     "orca": ">=1.4.246"
   },
@@ -14,6 +14,11 @@
         "id": "amber-chronometer-dark",
         "title": "Amber Chronometer",
         "path": "themes/dark.json"
+      },
+      {
+        "id": "amber-chronometer-soft",
+        "title": "Amber Chronometer Soft",
+        "path": "themes/soft.json"
       }
     ],
     "terminalThemes": [
@@ -21,6 +26,11 @@
         "id": "amber-chronometer-terminal",
         "title": "Amber Chronometer",
         "path": "terminal/dark.json"
+      },
+      {
+        "id": "amber-chronometer-soft-terminal",
+        "title": "Amber Chronometer Soft",
+        "path": "terminal/soft.json"
       }
     ]
   },
